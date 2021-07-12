@@ -1,7 +1,7 @@
-Wheels Upgrade:
+### Wheels Upgrade
 8Jx17:
-- https://www.ozracing.com/de/alufelgen/oz-racing/all-terrain/rally-raid
-- https://www.coopertire.de/reifen/cooper-discoverer-att?searchtype=car&car=Subaru+Outback+2.5+2015+-+2021&cartype=all&engine_spec=129&speed=K
+- [OZ Rally Raid](https://www.ozracing.com/de/alufelgen/oz-racing/all-terrain/rally-raid)
+- [Cooper Discoverer ATT](https://www.coopertire.de/reifen/cooper-discoverer-att?searchtype=car&car=Subaru+Outback+2.5+2015+-+2021&cartype=all&engine_spec=129&speed=K)
 
 Tents:
 - [Dachzelt mieten in Butzbach](https://www.campaz.de/autohome-maggiolina-columbus-overland-dachzelt-mieten/?gclid=Cj0KCQjw0K-HBhDDARIsAFJ6UGi4ss9ZZb8n6Iqybf_DQUZ2Nu77Y0GmdCO10J0AtqrP_hQJghS8KfkaAhN0EALw_wcB)
