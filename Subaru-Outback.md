@@ -5,6 +5,7 @@
 
 ### Tents
 - [Rozšíření - Přístřešek](https://www.claptop.cz/inpage/claptop-500/)
+- [Přístřešek Base Station](https://www.parys.cz/mivardi-pristresek-base-station-p130275/?cid=317)
 - [Dachzelt mieten in Butzbach](https://www.campaz.de/autohome-maggiolina-columbus-overland-dachzelt-mieten/?gclid=Cj0KCQjw0K-HBhDDARIsAFJ6UGi4ss9ZZb8n6Iqybf_DQUZ2Nu77Y0GmdCO10J0AtqrP_hQJghS8KfkaAhN0EALw_wcB)
 
 ### Sleeping in the car
