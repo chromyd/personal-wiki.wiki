@@ -11,3 +11,6 @@
 
 ### Sleeping in the car
 - [matrace a podložka](https://www.space4dreams.cz/p/316/nivelacni-system-s4d)
+
+### Cíle
+- [7 stunning hiking trails in Sweden | Scandinavian Traveler](https://scandinaviantraveler.com/en/places/7-stunning-hiking-trails-in-sweden)
