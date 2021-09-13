@@ -1,4 +1,8 @@
-# Vacation Days Saved
+# Vacation Days Saved By Year
+
+- See also https://bav.msg-life.com/diebahn
+- 1 day is worth: twAkiYXG4/X6pJ7MBJifYtI/2g2yrIFXuTgnLysrOQz4j7H9cPu0kDnYwZgUUHzA (aesencryption.net UP)
+
 Year|Days
 ---|---:
-2020|9
+2021|9
