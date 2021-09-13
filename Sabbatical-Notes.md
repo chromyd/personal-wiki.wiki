@@ -1,7 +1,7 @@
 # Vacation Days Saved By Year
 
 - See also https://bav.msg-life.com/diebahn
-- Day/EUR: U2FsdGVkX1/BHhMQbbNp1emhT8pPHqKqLDN9P0xygLU= (aes-128-cbc or pbdec UP)
+- Day/EUR: U2FsdGVkX1/BHhMQbbNp1emhT8pPHqKqLDN9P0xygLU= (aes-128-cbc UP)
 
 Year|Days
 ---|---:
