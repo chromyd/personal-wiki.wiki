@@ -1,7 +1,12 @@
 ### Wheels Upgrade
 8Jx17:
 - [OZ Rally Raid](https://www.ozracing.com/de/alufelgen/oz-racing/all-terrain/rally-raid)
-- [Cooper Discoverer ATT](https://www.coopertire.de/reifen/cooper-discoverer-att?searchtype=car&car=Subaru+Outback+2.5+2015+-+2021&cartype=all&engine_spec=129&speed=K)
+- [Cooper Discoverer ATT](https://www.coopertire.de/reifen/cooper-discoverer-att?searchtype=car&car=Subaru+Outback+2.5+2015+-+2021&cartype=all&engine_spec=129&speed=K) AT(4?)S!
+
+### Transport
+- Přívěs: http://www.agados.cz/vz-26-exclusive
+- Zahrádka: Thule Canyon 859XT
+- Nosníky: [Thule Wingbar Evo](https://www.thule.com/de-de/roof-rack/roof-racks-and-accessories/thule-wingbar-evo-118-_-711220)
 
 ### Tents
 - [Rozšíření - Přístřešek](https://www.claptop.cz/inpage/claptop-500/)
