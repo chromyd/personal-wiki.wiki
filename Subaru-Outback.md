@@ -1,7 +1,7 @@
 ### Wheels Upgrade
 8Jx17:
 - [OZ Rally Raid](https://www.ozracing.com/de/alufelgen/oz-racing/all-terrain/rally-raid)
-- [Cooper Discoverer ATT](https://www.coopertire.de/reifen/cooper-discoverer-att?searchtype=car&car=Subaru+Outback+2.5+2015+-+2021&cartype=all&engine_spec=129&speed=K) AT(4?)S!
+- [Cooper Discoverer ATT](https://www.coopertire.de/reifen/cooper-discoverer-att?searchtype=car&car=Subaru+Outback+2.5+2015+-+2021&cartype=all&engine_spec=129&speed=K) AT3 4S
 
 ### Transport
 - Přívěs: http://www.agados.cz/vz-26-exclusive
