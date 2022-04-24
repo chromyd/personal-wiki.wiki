@@ -23,3 +23,4 @@
 ### Cíle
 - [7 stunning hiking trails in Sweden | Scandinavian Traveler](https://scandinaviantraveler.com/en/places/7-stunning-hiking-trails-in-sweden)
 - ES: Nerpio, Rio Taibilla (upstream)
+- cool paddling Sommarøya (Jobbonholmen <-> Saltholmen)
