@@ -19,4 +19,6 @@ Sleduji tímto rozhodnutím (např. nákupem) více svůj prospěch, nebo prosp�
 
 == "Dilema sobce"
 
-"Jak při důsledné aplikaci břitvy služby zajistit, aby vůbec došly naplnění vlastní přání a tužby?"
+----
+Jak při důsledné aplikaci břitvy služby zajistit, aby vůbec došly naplnění vlastní přání a tužby?
+----
