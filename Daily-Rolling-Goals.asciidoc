@@ -1,3 +1,6 @@
-* [ ] update agenda for </dev-corner> (topics like time experiments?)
-* [ ] catch up on digital-platforms
-* [ ] catch up on mails
+* [ ] create new products page type and move products.css there
+
+== Mid Term Goals
+
+* [ ] FlexArb
+* [ ] Tax
