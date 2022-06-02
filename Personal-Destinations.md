@@ -2,6 +2,13 @@
 
 [Schluchting mit Markus Dutschke](https://www.naturpark-suedschwarzwald.de/de/freizeit-sport/details.php?id=38103)
 
+# Bodensee
+[Kanuverleih (https://lacanoa.de/kanuvermietung/mietgebuehren/)
+
+# Lichtenstein
+- Seealpsee
+- Schöner Mann
+
 # Via Ferratas
 ## Hoher Göll
 1. https://www.outdooractive.com/de/route/bergtour/berchtesgadener-alpen/hoher-goell-ueber-kehlstein-berchtesgadener-land/15656310/
