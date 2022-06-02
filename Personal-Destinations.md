@@ -3,11 +3,12 @@
 [Schluchting mit Markus Dutschke](https://www.naturpark-suedschwarzwald.de/de/freizeit-sport/details.php?id=38103)
 
 # Bodensee
-[Kanuverleih (https://lacanoa.de/kanuvermietung/mietgebuehren/)
+[Kanuverleih Reichenau](https://lacanoa.de/kanuvermietung/mietgebuehren/)
 
 # Lichtenstein
 - Seealpsee
 - Schöner Mann
+- [Alplochschlucht](https://www.rappenloch.at)
 
 # Via Ferratas
 ## Hoher Göll
