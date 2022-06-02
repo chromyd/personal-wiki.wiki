@@ -1,5 +1,5 @@
 # Schwarzwald
-(https://www.naturpark-suedschwarzwald.de/de/freizeit-sport/details.php?id=38103)[Schluchting mit Markus Dutschke]
+[https://www.naturpark-suedschwarzwald.de/de/freizeit-sport/details.php?id=38103](Schluchting mit Markus Dutschke)
 
 # Via Ferratas
 ## Hoher Göll
