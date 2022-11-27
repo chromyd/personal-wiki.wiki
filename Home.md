@@ -4,5 +4,6 @@ Welcome to the personal-wiki wiki!
 
 - [[Jobs]]
 - [[Aurora]]
+- [[Goals]]
 
 015237523429
