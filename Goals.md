@@ -5,3 +5,7 @@
 |Ride on KTM 890 Adv R||2024|
 |Return to Czechia||2028|
 |Change Team||2024|
+|Hike and ride MTB on Madeira||?|
+|Visit the States||?|
+|See solar Eclipse|Plan the trip to Spain|August 12,2026|
+|See NFL game in DE|Book tickets|June & November 2023|
