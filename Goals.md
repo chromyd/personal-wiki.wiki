@@ -2,6 +2,6 @@
 |----|-----------------|-----------|
 |See Aurora|Plan the trip|2023|
 |Win Chess Club Championship|Study chess regularly (at least once a week)|2025|
-|Ride on KTM 890 Adv R|||
+|Ride on KTM 890 Adv R||2024|
 |Return to Czechia||2028|
 |Change Team||2024|
