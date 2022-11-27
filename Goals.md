@@ -1,11 +1,11 @@
-|Goal|How to Achieve It|Target Date|
-|----|-----------------|-----------|
-|See Aurora|Plan the trip|2023|
-|See NFL game in DE|Book tickets|June & November 2023|
-|Change Team||2024|
-|Ride on KTM 890 Adv R||2024|
-|Win Chess Club Championship|Study chess regularly (at least once a week)|2025|
-|Hike and ride MTB on Madeira||?|
-|Visit the States||?|
-|See solar Eclipse|Plan the trip to Spain|August 12, 2026|
-|Return to Czechia||2028|
+|Cíl|Jak ho dosáhnout|Datum|
+|---|----------------|-----|
+|Vidět polární záři|Naplánovat výlet do Norska|2023|
+|Jít na zápas NFL v Německu|Objednat lístky|červen & listopad 2023|
+|Najít si nový tým||2024|
+|Užít si dobrodružství s KTM 890 Adventure R||2024|
+|Vyhrát přebor klubu|Pravidelně studovat šachy (aspoň jednou týdně)|2025|
+|Turistika a MTB na Madeiře||?|
+|Výlet do USA||?|
+|Vidět úplné zatmění Slunce|Naplánovat výlet do Španělska|12.8.2026|
+|Vrátit se do Česka||2028|
