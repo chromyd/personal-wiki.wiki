@@ -1,3 +1,7 @@
 |Goal|How to Achieve It|Target Date|
 |----|-----------------|-----------|
 |See Aurora|Plan the trip|2023|
+|Win Chess Club Championship|Study chess regularly (at least once a week)|2025|
+|Ride on KTM 890 Adv R|||
+|Return to Czechia||2028|
+|Change Team||2024|
