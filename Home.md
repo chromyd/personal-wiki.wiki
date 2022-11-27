@@ -1,6 +1,6 @@
 Welcome to the personal-wiki wiki!
 
-== Spotlight
+##  Spotlight
 
 - [[Jobs]]
 - [[Aurora]]
