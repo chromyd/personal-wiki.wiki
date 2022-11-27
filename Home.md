@@ -1,5 +1,8 @@
 Welcome to the personal-wiki wiki!
 
-See also [[Jobs]].
+== Spotlight
+
+- [[Jobs]]
+- [[Aurora]]
 
 015237523429
