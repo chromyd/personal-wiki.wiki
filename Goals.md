@@ -9,3 +9,4 @@
 |Výlet do USA||?|
 |Vidět úplné zatmění Slunce|Naplánovat výlet do Španělska|12.8.2026|
 |Vrátit se do Česka||2028|
+|Ostatní: PCT/440,TET,Zugsp|?|
