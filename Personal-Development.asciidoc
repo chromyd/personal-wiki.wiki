@@ -37,4 +37,8 @@ protože vlastní prospěch již nestojí na prvním místě.
 - Jaký je rozdíl mezi duší a vědomím?
 
 == 11.12.2022
-- "Software may be the stuff that dreams are made off but it runs in the physical world" -- Uncle Bob
+
+----
+Software may be the stuff that dreams are made off but it runs in the physical world
+-- Uncle Bob
+----
