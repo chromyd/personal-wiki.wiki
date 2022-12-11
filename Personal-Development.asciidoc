@@ -1,4 +1,4 @@
-= 25.04.2022: Princip služby
+== 25.04.2022: Princip služby
 
 Bůh nepotřebuje služebníky, ale lidé.
 Sloužit Bohu znamená upozadit svoje zájmy a hledat prospěch pro:
@@ -10,28 +10,31 @@ Sloužit Bohu znamená upozadit svoje zájmy a hledat prospěch pro:
 
 Zároveň je třeba hledat Boží vedení - například čtením Písma (spolehlivý způsob jak zkoumat Boží vůli a přitom se vyhýbat bludům).
 
-== "Břitva služby"
+=== "Břitva služby"
 
 ----
 Sleduji tímto rozhodnutím (např. nákupem) více svůj prospěch, nebo prospěch ostatních?
 ----
 
 
-== "Dilema sobce"
+=== "Dilema sobce"
 
 ----
 Jak při důsledné aplikaci břitvy služby zajistit, aby vůbec došly naplnění vlastní přání a tužby?
 ----
 
-== "Úleva altruisty"
+=== "Úleva altruisty"
 
 ----
 Na druhé straně břitva služby relativizuje porážky a neúspěchy v osobním životě,
 protože vlastní prospěch již nestojí na prvním místě.
 ----
 
-= 26.04.2025: Duše
+== 26.04.2022: Duše
 - Je pro Boha interakce s člověkem přínosná?
 - Když Bůh stvořil člověka k obrazu svému, znamená to, že je duše člověka nesmrtelná?
 - Mají zvířata duši? Pokud ano, v čem se fundamentálně liší od lidské duše? Neschopností páchání zla?
 - Jaký je rozdíl mezi duší a vědomím?
+
+== 11.12.2022
+- "Software may be the stuff that dreams are made off but it runs in the physical world" -- Uncle Bob
