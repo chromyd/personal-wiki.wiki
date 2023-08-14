@@ -1,3 +1,6 @@
+# Spreewald
+[Kanutour Lübbenau](https://www.spreewald-info.de/paddeln/kanutouren/luebbenau/)
+
 # Schwarzwald
 
 [Schluchting mit Markus Dutschke](https://www.naturpark-suedschwarzwald.de/de/freizeit-sport/details.php?id=38103)
